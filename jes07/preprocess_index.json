@@ -1,0 +1,178 @@
+[
+  {
+    "name": "CALCEBatteryClass.py",
+    "path": "CALCEBatteryClass.py",
+    "sha": "520640da7833751e3f1bd82a78707b6cf0cee6fe",
+    "size": 9707,
+    "url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/CALCEBatteryClass.py?ref=main",
+    "html_url": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/CALCEBatteryClass.py",
+    "git_url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/520640da7833751e3f1bd82a78707b6cf0cee6fe",
+    "download_url": "https://raw.githubusercontent.com/wang-fujin/Battery-dataset-preprocessing-code-library/main/CALCEBatteryClass.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/CALCEBatteryClass.py?ref=main",
+      "git": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/520640da7833751e3f1bd82a78707b6cf0cee6fe",
+      "html": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/CALCEBatteryClass.py"
+    }
+  },
+  {
+    "name": "CALCE_CS2.ipynb",
+    "path": "CALCE_CS2.ipynb",
+    "sha": "fa083d952b9026f0dbae12f714c8d6542c0932c0",
+    "size": 394978,
+    "url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/CALCE_CS2.ipynb?ref=main",
+    "html_url": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/CALCE_CS2.ipynb",
+    "git_url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/fa083d952b9026f0dbae12f714c8d6542c0932c0",
+    "download_url": "https://raw.githubusercontent.com/wang-fujin/Battery-dataset-preprocessing-code-library/main/CALCE_CS2.ipynb",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/CALCE_CS2.ipynb?ref=main",
+      "git": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/fa083d952b9026f0dbae12f714c8d6542c0932c0",
+      "html": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/CALCE_CS2.ipynb"
+    }
+  },
+  {
+    "name": "HUSTBatteryClass.py",
+    "path": "HUSTBatteryClass.py",
+    "sha": "3c51decdd20566eb1a9eafc4c02f1a705d214b4b",
+    "size": 8715,
+    "url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/HUSTBatteryClass.py?ref=main",
+    "html_url": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/HUSTBatteryClass.py",
+    "git_url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/3c51decdd20566eb1a9eafc4c02f1a705d214b4b",
+    "download_url": "https://raw.githubusercontent.com/wang-fujin/Battery-dataset-preprocessing-code-library/main/HUSTBatteryClass.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/HUSTBatteryClass.py?ref=main",
+      "git": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/3c51decdd20566eb1a9eafc4c02f1a705d214b4b",
+      "html": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/HUSTBatteryClass.py"
+    }
+  },
+  {
+    "name": "MITBatteryClass.py",
+    "path": "MITBatteryClass.py",
+    "sha": "82a7114456e806e1d84b7866cdf638ff2d9d27c1",
+    "size": 10701,
+    "url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/MITBatteryClass.py?ref=main",
+    "html_url": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/MITBatteryClass.py",
+    "git_url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/82a7114456e806e1d84b7866cdf638ff2d9d27c1",
+    "download_url": "https://raw.githubusercontent.com/wang-fujin/Battery-dataset-preprocessing-code-library/main/MITBatteryClass.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/MITBatteryClass.py?ref=main",
+      "git": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/82a7114456e806e1d84b7866cdf638ff2d9d27c1",
+      "html": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/MITBatteryClass.py"
+    }
+  },
+  {
+    "name": "OxfordBatteryClass.ipynb",
+    "path": "OxfordBatteryClass.ipynb",
+    "sha": "dcc526b8e8c5a4a6b9bda00321c5a9ae3cf3d69f",
+    "size": 7765,
+    "url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/OxfordBatteryClass.ipynb?ref=main",
+    "html_url": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/OxfordBatteryClass.ipynb",
+    "git_url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/dcc526b8e8c5a4a6b9bda00321c5a9ae3cf3d69f",
+    "download_url": "https://raw.githubusercontent.com/wang-fujin/Battery-dataset-preprocessing-code-library/main/OxfordBatteryClass.ipynb",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/OxfordBatteryClass.ipynb?ref=main",
+      "git": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/dcc526b8e8c5a4a6b9bda00321c5a9ae3cf3d69f",
+      "html": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/OxfordBatteryClass.ipynb"
+    }
+  },
+  {
+    "name": "README.md",
+    "path": "README.md",
+    "sha": "7f9ab82458a0f4c99ec44edb45a06a08fee2d693",
+    "size": 3393,
+    "url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/README.md?ref=main",
+    "html_url": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/README.md",
+    "git_url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/7f9ab82458a0f4c99ec44edb45a06a08fee2d693",
+    "download_url": "https://raw.githubusercontent.com/wang-fujin/Battery-dataset-preprocessing-code-library/main/README.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/README.md?ref=main",
+      "git": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/7f9ab82458a0f4c99ec44edb45a06a08fee2d693",
+      "html": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/README.md"
+    }
+  },
+  {
+    "name": "RWTHBatteryClass.py",
+    "path": "RWTHBatteryClass.py",
+    "sha": "afcada8cf07f36cd6d1ebb93d5029bbe3e6b7aca",
+    "size": 9766,
+    "url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/RWTHBatteryClass.py?ref=main",
+    "html_url": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/RWTHBatteryClass.py",
+    "git_url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/afcada8cf07f36cd6d1ebb93d5029bbe3e6b7aca",
+    "download_url": "https://raw.githubusercontent.com/wang-fujin/Battery-dataset-preprocessing-code-library/main/RWTHBatteryClass.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/RWTHBatteryClass.py?ref=main",
+      "git": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/afcada8cf07f36cd6d1ebb93d5029bbe3e6b7aca",
+      "html": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/RWTHBatteryClass.py"
+    }
+  },
+  {
+    "name": "TongJiBatteryClass.py",
+    "path": "TongJiBatteryClass.py",
+    "sha": "591cdead7907ad8f45927a3c8a5c2ceaa0820375",
+    "size": 8011,
+    "url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/TongJiBatteryClass.py?ref=main",
+    "html_url": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/TongJiBatteryClass.py",
+    "git_url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/591cdead7907ad8f45927a3c8a5c2ceaa0820375",
+    "download_url": "https://raw.githubusercontent.com/wang-fujin/Battery-dataset-preprocessing-code-library/main/TongJiBatteryClass.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/TongJiBatteryClass.py?ref=main",
+      "git": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/591cdead7907ad8f45927a3c8a5c2ceaa0820375",
+      "html": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/TongJiBatteryClass.py"
+    }
+  },
+  {
+    "name": "XJTUBatteryClass.py",
+    "path": "XJTUBatteryClass.py",
+    "sha": "a27f7face7dcb7e69afc2c4827417412f8acacc5",
+    "size": 13070,
+    "url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/XJTUBatteryClass.py?ref=main",
+    "html_url": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/XJTUBatteryClass.py",
+    "git_url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/a27f7face7dcb7e69afc2c4827417412f8acacc5",
+    "download_url": "https://raw.githubusercontent.com/wang-fujin/Battery-dataset-preprocessing-code-library/main/XJTUBatteryClass.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/XJTUBatteryClass.py?ref=main",
+      "git": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/a27f7face7dcb7e69afc2c4827417412f8acacc5",
+      "html": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/XJTUBatteryClass.py"
+    }
+  },
+  {
+    "name": "XJTU数据集分析.ipynb",
+    "path": "XJTU数据集分析.ipynb",
+    "sha": "ad1026c312a8f377e4c9eba136fc2ffb781fe3bf",
+    "size": 1780705,
+    "url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/XJTU%E6%95%B0%E6%8D%AE%E9%9B%86%E5%88%86%E6%9E%90.ipynb?ref=main",
+    "html_url": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/XJTU%E6%95%B0%E6%8D%AE%E9%9B%86%E5%88%86%E6%9E%90.ipynb",
+    "git_url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/ad1026c312a8f377e4c9eba136fc2ffb781fe3bf",
+    "download_url": "https://raw.githubusercontent.com/wang-fujin/Battery-dataset-preprocessing-code-library/main/XJTU数据集分析.ipynb",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/XJTU%E6%95%B0%E6%8D%AE%E9%9B%86%E5%88%86%E6%9E%90.ipynb?ref=main",
+      "git": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/ad1026c312a8f377e4c9eba136fc2ffb781fe3bf",
+      "html": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/XJTU%E6%95%B0%E6%8D%AE%E9%9B%86%E5%88%86%E6%9E%90.ipynb"
+    }
+  },
+  {
+    "name": "xjtu battery dataset.png",
+    "path": "xjtu battery dataset.png",
+    "sha": "3d8ff11ed0be5f321871fb3882365dd1c27b51f1",
+    "size": 265049,
+    "url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/xjtu%20battery%20dataset.png?ref=main",
+    "html_url": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/xjtu%20battery%20dataset.png",
+    "git_url": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/3d8ff11ed0be5f321871fb3882365dd1c27b51f1",
+    "download_url": "https://raw.githubusercontent.com/wang-fujin/Battery-dataset-preprocessing-code-library/main/xjtu%20battery%20dataset.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/contents/xjtu%20battery%20dataset.png?ref=main",
+      "git": "https://api.github.com/repos/wang-fujin/Battery-dataset-preprocessing-code-library/git/blobs/3d8ff11ed0be5f321871fb3882365dd1c27b51f1",
+      "html": "https://github.com/wang-fujin/Battery-dataset-preprocessing-code-library/blob/main/xjtu%20battery%20dataset.png"
+    }
+  }
+]

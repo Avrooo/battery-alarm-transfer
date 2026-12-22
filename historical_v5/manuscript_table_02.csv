@@ -1,0 +1,7 @@
+Fleet,Cathode,Capacity (mAh),Voltage (V),Temperature (°C),Protocol varied,Cells at 90%,Cells at 85%,Cells at 80%
+HUST,LFP,1100,2.0–3.6,30,multi-stage discharge,77,77,77
+MIT,LFP,1100,2.0–3.6,30,fast charge,115,15,0
+TJU-NCA,NCA,3500,2.65–4.2,"25, 35, 45",temperature,53,47,39
+TJU-NCM,NCM,3500,2.5–4.2,"25, 35, 45",temperature,38,27,21
+XJTU,NCM523,2000,2.5–4.2,room,six protocols,53,29,0
+RWTH (external),NCA,3400,≤ 4.05,25,none (one drive cycle),14,3,0

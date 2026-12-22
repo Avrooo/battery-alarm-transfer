@@ -1,0 +1,8 @@
+Rule,Miss limit met,Both limits met,Median miss (%),Median waste (%),"Meets miss limit, of 16 infeasible"
+"Model, old level (P0)",1 [1–2],1 [1–2],58.9,20.5,0
+Fixed age,10 [9–11],1 [1–2],9.7,43.7,7
+In-service conformal (P2),2 [2–5],2 [2–5],21.3,35.0,0
+Bayesian age (P3),11 [9–13],6 [5–7],4.7,35.5,8
+Trust the safer,12 [11–15],5 [4–6],2.9,46.7,8
+"P3, staggered entry",11 [10–13],2 [1–3],5.1,51.8,8
+"Trust the safer, staggered",12 [11–15],2 [1–4],2.4,56.0,8

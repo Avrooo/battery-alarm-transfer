@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+upload/*.zip
+upload/*.docx
+jes06/original_source/*.zip
+jes08/upstream/*
+!jes08/upstream/README.md

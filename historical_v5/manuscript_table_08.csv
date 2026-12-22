@@ -1,0 +1,9 @@
+Study,Change of cell fleet,Outcome evaluated,Threshold feasibility,Training vs calibration cells
+Ma et al. [2022],"yes, labelled new cells",SOH error,no,no
+Wang et al. [2024],"yes, fine-tuning",SOH error,no,no
+Cao et al. [2025]; Duan et al. [2025],"yes, domain adaptation",SOH error,no,no
+Zhang et al. [2026],"yes, several deployment shifts",interval coverage,no,no
+Liu [2026],"yes, cross-chemistry boundary test",per-cell interval coverage,no,no
+Kamariotis et al. [2024],no (one fleet),maintenance cost,no,no
+Bayat [2026],"no (one fleet, eight cells)",maintenance timing loss,no,no
+This study,20 cross-fleet changes and 10 external changes,"misses, waste, cost","exact feasible set, classes, severity",yes

@@ -1,0 +1,9 @@
+Rule,Miss limit met,Both limits met,Median M (%),Median M with pilots (%)
+"Model, old level (P0)",1,1,626,–
+In-service conformal (P2),4,3,376,–
+Bayesian age (P3),11,2,494,–
+Trust the safer,12,2,435,–
+Adaptive conformal (ACI),10,7,370,–
+P3 with pilots,11,2,340,588
+Trust the safer with pilots,13,4,289,557
+Pilot-and-retrain (PR),10,9,194,400

@@ -1,0 +1,1 @@
+PASS: 1,500 ridge split evaluations, 300 unique neural directional split evaluations, 150 disjoint partition audits, 30 repeated neural pilot split checks (identical D/RMSE/calibration level), 415 paired cells.

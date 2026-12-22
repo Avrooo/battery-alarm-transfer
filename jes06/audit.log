@@ -1,0 +1,33 @@
+endpoint 90 total pre-endpoint rows 30100 window support 0.9968106312292359 cells full 57 cells 86
+endpoint 85 total pre-endpoint rows 39512 window support 0.995596274549504 cells full 50 cells 86
+endpoint 80 total pre-endpoint rows 46334 window support 0.9947986359908491 cells full 49 cells 86
+diagnostics 9907 9904 bad [{'battery': 45, 'cycle': 936, 'voltage_start': 4.098359, 'capacity_Ah': 1.881938}, {'battery': 51, 'cycle': 211, 'voltage_start': 3.404719, 'capacity_Ah': 0.07920013}, {'battery': 11, 'cycle': 456, 'voltage_start': 3.457885, 'capacity_Ah': 0.09374814}]
+eligibility {90: {'eligible': 80, 'early': 6}, 85: {'eligible': 86}, 80: {'eligible': 86}}
+initial {'count': 86.0, 'mean': 2.4366341162790697, 'std': 0.008128057619669844, 'min': 2.418228, '25%': 2.43097825, '50%': 2.43665, '75%': 2.4402375, 'max': 2.461647} last {'count': 86.0, 'mean': 0.7845811514707217, 'std': 0.004652234833498397, 'min': 0.7710939643867522, '25%': 0.7824201983730743, '50%': 0.7853352982240377, '75%': 0.787790098482583, 'max': 0.793142338546202} upward 9 missing {5: 85, 10: 1}
+charge      voltage_support      current_support           both_support          
+                 sum mean             sum      mean          sum      mean
+step                                                                      
+12              9905  1.0            9901  0.999596         9848  0.994245
+22             39268  1.0           39254  0.999643        39079  0.995187
+charge count 49173 strict 48944 n_v {'count': 49173.0, 'mean': 30.347263742297603, 'std': 6.071378022962215, 'min': 10.0, '25%': 28.0, '50%': 31.0, '75%': 33.0, 'max': 55.0} n_i {'count': 49173.0, 'mean': 25.49417363187115, 'std': 2.0056840887802427, 'min': 0.0, '25%': 24.0, '50%': 25.0, '75%': 26.0, 'max': 36.0}
+ endpoint  n  eligible  early  censored  direct_eligible  persistent_eligible    lower    upper
+       90 86        80      6         0               85                   85 0.854308 0.973968
+       85 86        86      0         0               86                   86 0.958013 1.000000
+       80 86        86      0         0               86                   80 0.958013 1.000000
+ protocol  cells  eligible90  eligible85  eligible80
+        1      8           8           8           8
+        2      8           8           8           8
+        3      6           6           6           6
+        4      8           8           8           8
+        5      8           8           8           8
+        6      6           1           6           6
+        7      4           4           4           4
+        8      4           4           4           4
+        9      4           4           4           4
+       10      4           4           4           4
+       11      4           4           4           4
+       12      4           4           4           4
+       13      4           3           4           4
+       14      3           3           3           3
+       15      7           7           7           7
+       16      4           4           4           4

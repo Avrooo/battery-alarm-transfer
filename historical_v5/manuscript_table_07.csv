@@ -1,0 +1,7 @@
+Mark,Pre-specified test,Result,Verdict
+R8-0,"Eligible cells: ≥ 16 adequate, 10–15 underpowered, < 10 stop",14,underpowered; run and reported as such
+R8-1a,≥ 3 of the 4 changes between RWTH and the LFP fleets infeasible,4 of 4,passed
+R8-1b,≥ 4 of the 6 changes between RWTH and the oxide fleets infeasible,4 of 6,passed
+R8-2,RWTH source models feasible on own cells in ≥ 4 of 5 changes,5 of 5,passed
+R8-3,Old-fleet level outside the feasible set in ≥ 8 of 10 changes,9 of 10,passed
+R8-4,SOH error against severity (descriptive),"ρ = 0.41, p = 0.24",–

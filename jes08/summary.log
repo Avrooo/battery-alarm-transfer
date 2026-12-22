@@ -1,0 +1,31 @@
+       variant    group          method  n  infeasible  supported_I  supported_F  median_RMSE_pp  median_D  split_infeasible
+         all16 Original     source_only 20          18           17            2       51.268507  1.583100                71
+         all16 Original target_labelled 20           0            0           19        1.063463  0.586410                 3
+         all16 Shandong     source_only 10          10           10            0       50.288406  1.527154                47
+         all16 Shandong target_labelled 10           0            0            9        1.614801  0.851113                 3
+  CV6_absolute Original     source_only 20          19           19            1       22.241212  1.571974                87
+  CV6_absolute Original target_labelled 20           6            6            7        1.984783  0.917105                29
+  CV6_absolute Shandong     source_only 10          10            9            0       12.676872  1.573160                37
+  CV6_absolute Shandong target_labelled 10           1            1            2        1.895611  0.952095                 6
+  CV6_relative Original     source_only 20          18           17            2        7.718501  1.554764                88
+  CV6_relative Original target_labelled 20           7            5           10        1.921093  0.795494                27
+  CV6_relative Shandong     source_only 10           8            7            1        7.145808  1.547809                39
+  CV6_relative Shandong target_labelled 10           6            2            3        1.940018  1.176636                24
+Qtime_relative Original     source_only 20          15           11            5        6.042025  1.295606                62
+Qtime_relative Original target_labelled 20           7            1           12        1.172808  0.714286                25
+Qtime_relative Shandong     source_only 10           9            8            1        6.134793  1.596333                41
+Qtime_relative Shandong target_labelled 10           7            5            3        2.034074  1.191263                27
+      age_only Original     source_only 20          12            7            7        6.375293  1.061237                44
+      age_only Original target_labelled 20           8            1           12        1.580646  0.867532                31
+      age_only Shandong     source_only 10           7            5            3        4.216604  1.220729                37
+      age_only Shandong target_labelled 10           7            5            2        2.393922  1.216317                37
+    variant    group      method  n  infeasible  supported_I  supported_F  median_RMSE_pp  median_D  split_infeasible
+source_only Original source_only 20          18           18            2       15.667950  1.576590                74
+source_only Shandong source_only 10          10           10            0       17.242432  1.585902                43
+      coral Shandong       coral 10          10           10            0        8.457379  1.572694                44
+       dann Shandong        dann 10          10           10            0       41.417595  1.551074                46
+        mmd Shandong         mmd 10          10           10            0       12.537483  1.538177                46
+method  rmse_improved  severity_improved  rmse_improved_but_infeasible
+ coral              9                  4                             9
+  dann              1                  6                             1
+   mmd              6                  6                             6

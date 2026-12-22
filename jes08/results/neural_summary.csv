@@ -1,0 +1,6 @@
+variant,group,method,n,infeasible,supported_I,supported_F,median_RMSE_pp,median_D,split_infeasible
+source_only,Original,source_only,20,18,18,2,15.667949969092703,1.5765897670148004,74
+source_only,Shandong,source_only,10,10,10,0,17.242432347931576,1.5859015916818144,43
+coral,Shandong,coral,10,10,10,0,8.457378520782674,1.5726939678827971,44
+dann,Shandong,dann,10,10,10,0,41.41759450981799,1.5510744843681405,46
+mmd,Shandong,mmd,10,10,10,0,12.53748343760524,1.5381773399014615,46

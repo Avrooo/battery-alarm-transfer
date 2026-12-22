@@ -1,0 +1,4 @@
+endpoint,block_bootstrap_low,block_bootstrap_high,largest_protocol_fraction
+90,0.8023255813953488,1.0,0.09302325581395349
+85,1.0,1.0,0.09302325581395349
+80,1.0,1.0,0.09302325581395349

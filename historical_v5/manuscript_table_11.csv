@@ -1,0 +1,9 @@
+Setting,Changes,Transferable,Recoverable,Infeasible
+SOH 90% (main),20,1,3,16
+SOH 85% (retrained),20,1,5,14
+SOH 80% (HUST and TJU fleets),6,0,1,5
+"90%, without HUST",12,–,–,10
+"90%, without MIT",12,–,–,10
+"90%, without TJU-NCA",12,–,–,10
+"90%, without TJU-NCM",12,–,–,9
+"90%, without XJTU",12,–,–,9

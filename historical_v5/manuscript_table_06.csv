@@ -1,0 +1,10 @@
+Mark,Pre-specified test,Result,Verdict
+R7-1,Exact search keeps 1 T / 3 R / 16 I,"1 / 3 / 16, no class changes",kept
+R7-2,Old-cell miss ≤ mean split bound + 2 points,6.5% against 7.6%,"kept, reworded against each split’s bound"
+R7-3,≥ 12 infeasible changes feasible on own source cells,16 of 16,passed: transfer-caused
+R7-4,Greedy removal of ≤ 3 cells restores ≥ half of infeasible change-splits (“few cells”),21 of 80 (26%),rejected: infeasibility is broad
+R7-5,Affine and isotonic recalibration leave all 20 classes unchanged (five-split curves),"19 of 20 for each; within splits, affine 100 of 100",failed as pre-specified; holds within splits
+R7-6,≥ 50% infeasible in every leave-one-fleet-out subset,75% to 83%,passed
+R7-7,≥ 10 of 20 infeasible at 85% and ≥ 4 of 6 at 80%,14 of 20; 5 of 6,passed
+R7-8,"At 8 training cells, feasible share exceeds attainment with 8 calibration cells by ≥ 20 points",79% against 34%,passed
+R7-9,Remove the untested “about 20 lives” recommendation,removed,done

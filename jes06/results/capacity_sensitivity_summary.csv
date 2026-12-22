@@ -1,0 +1,16 @@
+rule,endpoint,censored,early,eligible
+baseline_first,80,0,0,86
+baseline_first,85,0,0,86
+baseline_first,90,0,6,80
+baseline_median_first3,80,0,0,86
+baseline_median_first3,85,0,0,86
+baseline_median_first3,90,0,1,85
+include_flagged_low_start,80,0,0,86
+include_flagged_low_start,85,0,0,86
+include_flagged_low_start,90,0,6,80
+nominal_2.4Ah,80,21,0,65
+nominal_2.4Ah,85,0,0,86
+nominal_2.4Ah,90,0,1,85
+start_v_4.0,80,0,0,86
+start_v_4.0,85,0,0,86
+start_v_4.0,90,0,6,80

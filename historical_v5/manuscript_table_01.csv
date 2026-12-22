@@ -1,0 +1,15 @@
+Symbol,Meaning
+"S, T",old (source) and new (target) cell fleet
+ỹᵢ(t),smoothed SOH estimate of cell i at cycle t
+cᵢ,worst (lowest) smoothed estimate of cell i before end of life
+Lᵢ,end-of-life cycle of cell i (SOH 90%; 85% and 80% in sensitivity analyses)
+"g, g_S",alarm level; level calibrated on old-fleet cells
+τᵢ(g),alarm cycle of cell i at level g
+"R_T(g), W_T(g)",miss risk and mean wasted-life fraction on the new fleet
+"ε, ω",risk limit (7%) and waste limit (50%)
+G_T,feasible set of levels
+g_ε,smallest level meeting the risk limit
+D_T,decision severity; D ≤ 1 means a feasible level exists
+n_cal,number of calibration cells
+k_train,number of labelled new-fleet cells used for training
+M,long-run cost rate above perfect timing (%)

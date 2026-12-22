@@ -1,0 +1,4 @@
+method,rmse_improved,severity_improved,rmse_improved_but_infeasible
+coral,9,4,9
+dann,1,6,1
+mmd,6,6,6

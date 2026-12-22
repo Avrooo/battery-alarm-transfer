@@ -1,0 +1,19 @@
+capacity check qualified median/max relative discrepancy {'count': 9904.0, 'mean': 0.0005078775754050342, 'std': 0.00035210492868881227, 'min': 6.413391505902091e-06, '25%': 0.00047867525058966417, '50%': 0.000506445017108718, '75%': 0.0005501613090329175, 'max': 0.03470969583605969}
+status                              censored  early  eligible
+rule                      endpoint                           
+baseline_first            80               0      0        86
+                          85               0      0        86
+                          90               0      6        80
+baseline_median_first3    80               0      0        86
+                          85               0      0        86
+                          90               0      1        85
+include_flagged_low_start 80               0      0        86
+                          85               0      0        86
+                          90               0      6        80
+nominal_2.4Ah             80              21      0        65
+                          85               0      0        86
+                          90               0      1        85
+start_v_4.0               80               0      0        86
+                          85               0      0        86
+                          90               0      6        80
+[{'endpoint': 90, 'block_bootstrap_low': np.float64(0.8023255813953488), 'block_bootstrap_high': np.float64(1.0), 'largest_protocol_fraction': np.float64(0.09302325581395349)}, {'endpoint': 85, 'block_bootstrap_low': np.float64(1.0), 'block_bootstrap_high': np.float64(1.0), 'largest_protocol_fraction': np.float64(0.09302325581395349)}, {'endpoint': 80, 'block_bootstrap_low': np.float64(1.0), 'block_bootstrap_high': np.float64(1.0), 'largest_protocol_fraction': np.float64(0.09302325581395349)}]

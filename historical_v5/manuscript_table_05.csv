@@ -1,0 +1,11 @@
+Step,Check,Outcome,Action,Evidence in this study
+1. Certify,Is 1/(n_cal + 1) ≤ ε?,No,"Add calibration cells (n_cal ≥ 14 for 7%, ≥ 19 for 5%) or report the marginal rank bound",Median split bound above 7% in 12 of 20 changes; 80 of 100 splits could not certify 5%
+2. Classify,Class of the change on new-fleet cells with known end of life,Directly transferable,Qualify g_S independently,1 of 20 changes
+,,Recoverable,Estimate and independently qualify a margin,3 of 20; ACI safe and not wasteful in all 3
+,,Infeasible,Do not expect monotone within-split recalibration to repair infeasibility; reassess estimator,"16 of 20, all supported by the bootstrap"
+3. Diagnose,Is the source model feasible on its own held-out cells?,Yes,Transfer-associated conflict: collect labelled target cells,16 of 16 infeasible changes
+,,No,Improve the estimator on the old fleet before transferring it,none here
+4. Budget training cells,Share of splits with a feasible threshold as cells are added,High enough for the application,Retrain with these cells,8 cells: 79% of splits feasible; 16 cells: 92%
+5. Budget calibration cells,Attainment probability P_att,≥ 0.8,Independently validate the retrained policy,Reached with 12 to 32 labelled cells in 8 of 20 changes; not reachable in 12 within the cells available
+6. Interim rule,Until step 5 is met,–,Use an independently qualified interim policy; age rules are candidate references,"Safe in 11 to 12 of 20 changes, 8 of 16 infeasible ones"
+7. Pilot cost,Fleet size relative to the pilot set,Small fleet,Prefer the age rule; pilots run to end of life cost more than they save,8 pilots roughly doubled the median cost rate of pilot rules

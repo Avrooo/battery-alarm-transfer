@@ -1,0 +1,11 @@
+import pandas as pd, numpy as np, zipfile,gzip
+z=zipfile.ZipFile('upload/JES06_Shandong_Compact.zip')
+def read(n):return pd.read_csv(gzip.GzipFile(fileobj=z.open(n)))
+S=pd.concat([read(n).assign(file=n.split('_')[0]) for n in z.namelist() if n.endswith('_steps.csv.gz')],ignore_index=True)
+print('shape',S.shape,'ids',S.battery.nunique(),'protocols',S.protocol.nunique())
+print(S.groupby(['file','battery','protocol']).cycle.agg(['min','max','nunique']).to_string())
+D=S[(S.current_mean<-.05)&(S.duration_s>60)].copy()
+D['I']=(-D.current_mean).round(2);D['Vs']=D.voltage_start.round(1);D['Ve']=D.voltage_end.round(1)
+print(D.groupby(['I','Vs','Ve','step']).size().sort_values(ascending=False).head(50))
+print('diag candidates:',D[(D.I.between(.46,.50))&(D.Vs>=4.1)&(D.Ve.between(2.9,3.1))].groupby('battery').cycle.agg(['min','max','nunique']).describe())
+S.to_pickle('jes06/steps.pkl')
